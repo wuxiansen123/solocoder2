@@ -1,0 +1,38 @@
+{
+  "name": "distributed-task-scheduler",
+  "version": "1.0.0",
+  "description": "分布式任务调度与工作流编排平台",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "worker-sdk:build": "cd worker-sdk && npm run build"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.11.0",
+    "axios": "^1.6.2",
+    "bcrypt": "^5.1.1",
+    "cron-parser": "^4.9.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "graphql": "^16.8.1",
+    "graphql-http": "^1.22.0",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.7",
+    "pg": "^8.11.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "^20.10.5",
+    "@types/nodemailer": "^6.4.14",
+    "@types/pg": "^8.10.9",
+    "@types/uuid": "^9.0.7",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}
